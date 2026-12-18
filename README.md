@@ -12,7 +12,7 @@ The manuscript reports **5,453 women** diagnosed in 2000–2015 with T1–2, N1�
 
 ## How to read the curves
 
-![Dynamic RMST differences for estrogen receptor status, chemotherapy and radiotherapy](figures/dynamic-rmst.png)
+![Dynamic RMST differences for estrogen receptor status, chemotherapy and radiotherapy](figures/dynamic-rmst-en.png)
 
 *Figure 3 from the study. From left to right, the panels compare estrogen receptor (ER) status, chemotherapy and radiotherapy. The solid line shows the estimated difference, dashed lines show pointwise intervals and shading shows a simultaneous confidence band.*
 
@@ -28,7 +28,7 @@ These are **unadjusted observational comparisons**. Treatment selection and grou
 
 ## Survival by group
 
-![Survival curves for the same three comparisons in the same order](figures/survival.png)
+![Survival curves for the same three comparisons in the same order](figures/survival-en.png)
 
 *Figure 2 from the study. Black denotes ER positive, chemotherapy or radiotherapy. Gray denotes the corresponding comparison group.*
 
